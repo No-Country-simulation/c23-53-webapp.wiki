@@ -2,7 +2,7 @@
 
 Bienvenido a la documentación de **CultureUI**, un proyecto diseñado para ofrecer componentes reutilizables y accesibles para desarrolladores web. Aquí encontrarás información clave sobre el desarrollo y pruebas al proyecto.  
 
-## Contenido de la Wiki  
+## Contenido:
 🔹 **Especificaciones de Requisitos de Software** – Detalles sobre las funcionalidades y necesidades del sistema.  
 🔹 **Historias de Usuario** – Descripción de los escenarios clave desde la perspectiva del usuario.  
 🔹 **Criterios de Aceptación** – Condiciones que deben cumplirse para validar cada funcionalidad.  
