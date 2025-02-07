@@ -4,9 +4,9 @@ Bienvenido a la documentación de **CultureUI**, un proyecto diseñado para ofre
 
 ## Contenido:
 🔹 **Especificaciones de Requisitos de Software** – Detalles sobre las funcionalidades y necesidades del sistema.  
-🔹 **Historias de Usuario** – Descripción de los escenarios clave desde la perspectiva del usuario.  
-🔹 **Criterios de Aceptación** – Condiciones que deben cumplirse para validar cada funcionalidad.  
-🔹 **Casos de Prueba Manuales** – Pruebas funcionales esenciales para asegurar la calidad del sistema.  
+🔹 **Historias de usuario** – Descripción de los escenarios clave desde la perspectiva del usuario.  
+🔹 **Criterios de aceptación** – Condiciones que deben cumplirse para validar cada funcionalidad.  
+🔹 **Casos de pruebas manuales** – Pruebas funcionales esenciales para asegurar la calidad del sistema.  
 
 ## ¿Cómo contribuir?  
 Si deseas colaborar con mejoras o tienes sugerencias, puedes abrir un **issue** en el repositorio.  
